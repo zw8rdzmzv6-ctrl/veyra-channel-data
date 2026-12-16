@@ -1,0 +1,45 @@
+# veyra-channel-data
+
+The channel data that [Veyra](https://github.com/zw8rdzmzv6-ctrl/veyra), a Mac and iPad IPTV
+player, reads to match channels to TV guides. Veyra downloads it at most once a day and
+uses its own built-in copy until a download passes its checks.
+
+## Files
+
+| File | What it holds |
+| --- | --- |
+| `manifest.json` | The format (`schema`), the version (the day it was built, `yyyymmdd`) and each file's size and SHA-256. |
+| `guides.json` | The built-in public TV guides Veyra can add to a provider's guide list, in their default order, with the country each was made for and when Veyra turns it on by itself. |
+| `names.json` | Channel names and alternative names for the US, the UK, Canada, Australia, Ireland and New Zealand, used to match a provider's channel to a guide entry. |
+
+Nothing here is about any provider or person: no provider addresses, logins or channel lists.
+
+## Changing it
+
+1. Edit `guides.json` by hand, or refresh the names from iptv-org (step 2).
+2. Run `python3 -I scripts/rebuild.py` (add `--channels <path to channels.csv>` to rebuild
+   `names.json` from a downloaded copy of iptv-org's `data/channels.csv`).
+   It checks `guides.json` and writes `manifest.json` with today's version.
+3. Commit and push. Every copy of Veyra picks the change up within a day.
+
+A copy of Veyra built before a change keeps working: a manifest with a newer `schema` is ignored,
+and a download that fails its checks falls back to the built-in copy.
+
+## Where it comes from (attribution)
+
+- **Channel names:** [iptv-org/database](https://github.com/iptv-org/database), `data/channels.csv`,
+  released under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain
+  dedication). No attribution is required; it is given anyway, with thanks.
+- **Guide addresses:** the guides themselves are published by their own projects and are not copied
+  here, only their public addresses:
+  - [EPGShare01](https://epgshare01.online) (United States, US local stations, US sports,
+    United Kingdom, Canada);
+  - [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz) by Matt Huisman (Pluto TV, Samsung TV Plus,
+    Plex);
+  - EPGenius, from [ferteque/Curated-M3U-Repository](https://github.com/ferteque/Curated-M3U-Repository),
+    a guide made for one service's channel names; Veyra uses it only for a provider whose channel
+    names it lists.
+
+## License
+
+The files here are released under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/).

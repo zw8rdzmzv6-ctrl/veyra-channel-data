@@ -1,0 +1,14 @@
+{
+  "files": {
+    "guides.json": {
+      "sha256": "9b8153da92a9c9f6804799056c9b1cbedaf519eff1622013a733acb89a260024",
+      "size": 2684
+    },
+    "names.json": {
+      "sha256": "610385812b4d8ba10b313eacdaa27746f7ff5f729c05c3f5f1cad639be3d69b4",
+      "size": 430685
+    }
+  },
+  "schema": 1,
+  "version": 20261215
+}

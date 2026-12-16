@@ -1,0 +1,94 @@
+{
+  "guides": [
+    {
+      "key": "epgenius",
+      "label": "EPGenius",
+      "url": "https://raw.githubusercontent.com/ferteque/Curated-M3U-Repository/main/epg15.xml.gz",
+      "pick": "provider-names",
+      "minimumNameShare": 0.5,
+      "expectedBytes": 6700000,
+      "source": "ferteque/Curated-M3U-Repository (epg15.xml.gz)"
+    },
+    {
+      "key": "us2",
+      "label": "EPGShare01 United States",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
+      "country": "US",
+      "pick": "country",
+      "minimumChannels": 20,
+      "expectedBytes": 6600000,
+      "source": "epgshare01.online"
+    },
+    {
+      "key": "uslocals1",
+      "label": "EPGShare01 US Local Stations",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
+      "country": "US",
+      "pick": "us-locals",
+      "minimumChannels": 1,
+      "expectedBytes": 56000000,
+      "heavy": true,
+      "source": "epgshare01.online"
+    },
+    {
+      "key": "ussports1",
+      "label": "EPGShare01 US Sports",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz",
+      "country": "US",
+      "pick": "country",
+      "minimumChannels": 20,
+      "expectedBytes": 850000,
+      "source": "epgshare01.online"
+    },
+    {
+      "key": "uk1",
+      "label": "EPGShare01 United Kingdom",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
+      "country": "UK",
+      "pick": "country",
+      "minimumChannels": 20,
+      "expectedBytes": 2800000,
+      "source": "epgshare01.online"
+    },
+    {
+      "key": "ca2",
+      "label": "EPGShare01 Canada",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
+      "country": "CA",
+      "pick": "country",
+      "minimumChannels": 20,
+      "expectedBytes": 6500000,
+      "source": "epgshare01.online"
+    },
+    {
+      "key": "plutous",
+      "label": "Pluto TV (US)",
+      "url": "https://i.mjh.nz/PlutoTV/us.xml.gz",
+      "country": "US",
+      "pick": "country",
+      "minimumChannels": 20,
+      "expectedBytes": 1000000,
+      "source": "i.mjh.nz (matthuisman)"
+    },
+    {
+      "key": "samsungus",
+      "label": "Samsung TV Plus (US)",
+      "url": "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
+      "country": "US",
+      "pick": "country",
+      "minimumChannels": 20,
+      "expectedBytes": 520000,
+      "source": "i.mjh.nz (matthuisman)"
+    },
+    {
+      "key": "plexus",
+      "label": "Plex (US)",
+      "url": "https://i.mjh.nz/Plex/us.xml.gz",
+      "country": "US",
+      "pick": "country",
+      "minimumChannels": 20,
+      "expectedBytes": 1300000,
+      "source": "i.mjh.nz (matthuisman)"
+    }
+  ]
+}
