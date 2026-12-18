@@ -3,17 +3,19 @@
 
     python3 -I scripts/rebuild.py [--channels <path to iptv-org channels.csv>] [--version yyyymmdd]
 
+- logos.json: built by scripts/build-logos.py (run it first); listed in the manifest when present.
 - names.json: with --channels, rebuilt from iptv-org's database (data/channels.csv, CC0-1.0;
   https://github.com/iptv-org/database). Download channels.csv yourself first. Only the US,
   the UK, Canada, Australia, Ireland and New Zealand are kept: each channel's id, country, name
   and alternative names (closed channels too, since providers still carry their names).
-  Without --channels, names.json is kept as it is and only its version is updated.
+  Without --channels, names.json is kept exactly as it is, its own version included.
 - guides.json: edited by hand. This script checks it (https addresses, unique keys, known picks).
 - manifest.json: always written: the schema, the version (today by default) and every file's
   size and SHA-256. Veyra uses a downloaded copy only when every file matches its manifest entry
   and its version is at least the version of the copy built into the app.
 
-The version goes into every guide's match stamp, so a new version makes saved guides match again.
+names.json's own version goes into every guide's match stamp, so new names make saved guides
+match again; the manifest's version only says which copy is newer.
 """
 import argparse
 import csv
@@ -84,18 +86,22 @@ def main():
 
     if args.channels:
         names = build_names(args.channels, args.version)
+        write_json("names.json", names)
     else:
+        # Kept as it is, its own version included: that version is part of every guide's match
+        # stamp, so changing it without new names would make every saved guide match again.
         with open(os.path.join(ROOT, "names.json"), encoding="utf-8") as fh:
             names = json.load(fh)
-        names["version"] = args.version
-    write_json("names.json", names)
 
     with open(os.path.join(ROOT, "guides.json"), encoding="utf-8") as fh:
         guides = json.load(fh)
     check_guides(guides)
 
     files = {}
-    for name in ("guides.json", "names.json"):
+    # logos.json (scripts/build-logos.py) is listed when present; a Veyra built before it
+    # ignores a file it doesn't know.
+    listed = ["guides.json", "names.json"] + (["logos.json"] if os.path.exists(os.path.join(ROOT, "logos.json")) else [])
+    for name in listed:
         with open(os.path.join(ROOT, name), "rb") as fh:
             data = fh.read()
         files[name] = {"size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
@@ -103,7 +109,7 @@ def main():
     with open(os.path.join(ROOT, "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, indent=2, sort_keys=True)
         fh.write("\n")
-    print(f"version {args.version}: {len(names['channels'])} names, {len(guides['guides'])} guides")
+    print(f"version {args.version}: {len(names['channels'])} names, {len(guides['guides'])} guides, files {', '.join(listed)}")
 
 
 if __name__ == "__main__":

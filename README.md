@@ -11,12 +11,14 @@ uses its own built-in copy until a download passes its checks.
 | `manifest.json` | The format (`schema`), the version (the day it was built, `yyyymmdd`) and each file's size and SHA-256. |
 | `guides.json` | The built-in public TV guides Veyra can add to a provider's guide list, in their default order, with the country each was made for and when Veyra turns it on by itself. |
 | `names.json` | Channel names and alternative names for the US, the UK, Canada, Australia, Ireland and New Zealand, used to match a provider's channel to a guide entry. |
+| `logos.json` | Where each channel logo lives in two GitHub logo collections, at a pinned commit: folder, file name, country, and call signs for local stations. File names only: no images are copied here. |
 
 Nothing here is about any provider or person: no provider addresses, logins or channel lists.
 
 ## Changing it
 
-1. Edit `guides.json` by hand, or refresh the names from iptv-org (step 2).
+1. Edit `guides.json` by hand, refresh the names from iptv-org (step 2), or move the logo
+   collections to newer commits with `python3 -I scripts/build-logos.py` (it prints the commits used).
 2. Run `python3 -I scripts/rebuild.py` (add `--channels <path to channels.csv>` to rebuild
    `names.json` from a downloaded copy of iptv-org's `data/channels.csv`).
    It checks `guides.json` and writes `manifest.json` with today's version.
@@ -40,6 +42,14 @@ and a download that fails its checks falls back to the built-in copy.
     a guide made for one service's channel names; Veyra uses it only for a provider whose channel
     names it lists.
 
+- **Channel logos:** only the locations of files in two collections are listed; the images stay
+  in those repositories and Veyra downloads each one from there when it is needed:
+  - [tv-logo/tv-logos](https://github.com/tv-logo/tv-logos);
+  - [K-yzu/Logos](https://github.com/K-yzu/Logos).
+
+  Both collections are offered for personal use; the logos are the trademarks of their owners.
+  Veyra uses them for its owner's personal viewing only.
+
 ## License
 
-The files here are released under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+The files here (lists of names, addresses and file locations, not the logos themselves) are released under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/).
