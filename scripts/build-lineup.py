@@ -87,12 +87,25 @@ SHOWN = {
 OTHER = {
     "FanDuel Sports Network West": ["FanDuel Sports West", "FDSN West", "Bally Sports West", "Fox Sports West"],
     "FanDuel Sports Network SoCal": ["FanDuel Sports SoCal", "FDSN SoCal", "Bally Sports SoCal", "Prime Ticket"],
-    "Spectrum SportsNet LA": ["SportsNet LA", "Spectrum SportsNet LA Dodgers", "SNLA"],
-    "Spectrum SportsNet": ["Spectrum SportsNet Lakers", "Spectrum SportsNet Lakers Sparks"],
+    "Spectrum SportsNet LA": ["SportsNet LA", "SportsNet LA Dodgers", "Spectrum SportsNet LA Dodgers", "SNLA"],
+    "Spectrum SportsNet": ["Spectrum SportsNet Lakers", "SportsNet LA Lakers"],
+    "National Geographic Wild": ["Nat Geo Wild", "NatGeo Wild"],
+    "National Geographic Mundo": ["Nat Geo Mundo", "NatGeo Mundo"],
+    "SonLife Network": ["SonLife", "SBN SonLife", "SonLife Broadcasting Network"],
+    "Impact Television Network": ["Impact TV", "Impact Network"],
+    "Canal Once (Mexico)": ["Canal Once", "Canal Once Internacional", "Canal Once Int"],
+    "Caracol TV Internacional": ["Caracol Internacional", "Caracol International", "Caracol TV"],
+    "RCN Nuestra Tele": ["RCN Internacional", "RCN Nuestra Tele Internacional"],
+    "Antena 3 Internacional": ["Antena 3 Int", "Antena 3"],
+    "TVE Internacional": ["TVE Int", "TVE"],
+    "Telemicro - Canal 5": ["Telemicro 5", "Telemicro"],
+    "De Pelicula Clasico": ["De Pelicula Classico", "De Película Clásico"],
+    "Discovery en Espanol": ["Discovery en Español"],
+    "Cartoon Network Espanol": ["Cartoon Network en Español"],
     "beIN Sport": ["beIN Sports", "beIN Sports USA", "beIN Sports 1"],
     "beIN Sport en Espanol": ["beIN Sports en Español", "beIN Sports Espanol", "beIN Sports Español", "beIN Español"],
     "UP": ["UP TV", "UPtv", "UP Faith & Family", "UP Faith and Family"],
-    "El Rey Network": ["El Rey", "El Rey TV"],
+    "El Rey Network": ["El Rey", "El Rey TV", "El Rey Rebel"],
     "Crime & Investigation Network": ["Crime + Investigation", "Crime & Investigation", "Crime and Investigation"],
     "Cinemax Action": ["ActionMax", "Cinemax ActionMax", "Action Max"],
     "Starz Encore Action": ["Encore Action"],
@@ -213,6 +226,8 @@ def build(rows, names):
             if sub:
                 slot["sub"] = sub
                 slot["name"] = SHOWN.get(name, name)
+                if slot["name"] != name:
+                    slot["names"] = [name]
                 iid = by_name.get(fold(name))  # a sub-channel carries a national network ("Cozi TV")
             else:
                 shown, other = LOCAL.get(call, (name, []))
@@ -232,6 +247,9 @@ def build(rows, names):
             for extra in other:
                 iid = iid or by_name.get(fold(extra))
             slot["name"] = SHOWN.get(name, name)
+            # The listing's own name stays an other name when a plainer one is shown.
+            if slot["name"] != name and name not in other:
+                other = other + [name]
             if other:
                 slot["names"] = other
             ident = iid or fold(name)
