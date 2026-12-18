@@ -12,13 +12,15 @@ uses its own built-in copy until a download passes its checks.
 | `guides.json` | The built-in public TV guides Veyra can add to a provider's guide list, in their default order, with the country each was made for and when Veyra turns it on by itself. |
 | `names.json` | Channel names and alternative names for the US, the UK, Canada, Australia, Ireland and New Zealand, used to match a provider's channel to a guide entry. |
 | `logos.json` | Where each channel logo lives in two GitHub logo collections, at a pinned commit: folder, file name, country, and call signs for local stations. File names only: no images are copied here. |
+| `lineups.json` | A city's cable channel numbers as a template for Veyra's Lineup: each number with a plain name and what finds the channel (iptv-org ids, call signs, other names, language). For now one lineup: Spectrum Los Angeles. |
 
 Nothing here is about any provider or person: no provider addresses, logins or channel lists.
 
 ## Changing it
 
-1. Edit `guides.json` by hand, refresh the names from iptv-org (step 2), or move the logo
-   collections to newer commits with `python3 -I scripts/build-logos.py` (it prints the commits used).
+1. Edit `guides.json` by hand, refresh the names from iptv-org (step 2), move the logo
+   collections to newer commits with `python3 -I scripts/build-logos.py` (it prints the commits used),
+   or rebuild a lineup with `python3 -I scripts/build-lineup.py` (see the script for its input).
 2. Run `python3 -I scripts/rebuild.py` (add `--channels <path to channels.csv>` to rebuild
    `names.json` from a downloaded copy of iptv-org's `data/channels.csv`).
    It checks `guides.json` and writes `manifest.json` with today's version.
@@ -42,6 +44,10 @@ and a download that fails its checks falls back to the built-in copy.
     a guide made for one service's channel names; Veyra uses it only for a provider whose channel
     names it lists.
 
+- **Lineup numbers:** channel numbers, call signs and channel names (facts) of Spectrum's
+  Brentwood / Eagle Rock / West LA lineup as a public channel listing (TV Passport) showed it on
+  2026-12-18, checked against Spectrum's own channel sheet for the same area (August 2023). No
+  listing text or layout is copied.
 - **Channel logos:** only the locations of files in two collections are listed; the images stay
   in those repositories and Veyra downloads each one from there when it is needed:
   - [tv-logo/tv-logos](https://github.com/tv-logo/tv-logos);

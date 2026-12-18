@@ -4,6 +4,8 @@
     python3 -I scripts/rebuild.py [--channels <path to iptv-org channels.csv>] [--version yyyymmdd]
 
 - logos.json: built by scripts/build-logos.py (run it first); listed in the manifest when present.
+- lineups.json: built by scripts/build-lineup.py (run it first); checked here (whole numbers from 1
+  to 9999, each once per lineup) and listed in the manifest when present.
 - names.json: with --channels, rebuilt from iptv-org's database (data/channels.csv, CC0-1.0;
   https://github.com/iptv-org/database). Download channels.csv yourself first. Only the US,
   the UK, Canada, Australia, Ireland and New Zealand are kept: each channel's id, country, name
@@ -72,6 +74,15 @@ def check_guides(guides):
             sys.exit(f"guides.json: {guide['key']} picks by country but names none")
 
 
+def check_lineups(lineups):
+    for lineup in lineups["lineups"]:
+        numbers = [slot["n"] for slot in lineup["slots"]]
+        if any(not isinstance(n, int) or not 1 <= n <= 9999 for n in numbers):
+            sys.exit(f"lineups.json: {lineup['key']} has a number that isn't a whole number from 1 to 9999")
+        if len(numbers) != len(set(numbers)):
+            sys.exit(f"lineups.json: {lineup['key']} lists a number twice")
+
+
 def write_json(name, value):
     with open(os.path.join(ROOT, name), "w", encoding="utf-8") as fh:
         json.dump(value, fh, ensure_ascii=False, separators=(",", ":"))
@@ -97,10 +108,15 @@ def main():
         guides = json.load(fh)
     check_guides(guides)
 
+    if os.path.exists(os.path.join(ROOT, "lineups.json")):
+        with open(os.path.join(ROOT, "lineups.json"), encoding="utf-8") as fh:
+            check_lineups(json.load(fh))
+
     files = {}
-    # logos.json (scripts/build-logos.py) is listed when present; a Veyra built before it
-    # ignores a file it doesn't know.
-    listed = ["guides.json", "names.json"] + (["logos.json"] if os.path.exists(os.path.join(ROOT, "logos.json")) else [])
+    # logos.json (scripts/build-logos.py) and lineups.json (scripts/build-lineup.py) are listed
+    # when present; a Veyra built before them ignores a file it doesn't know.
+    optional = [name for name in ("logos.json", "lineups.json") if os.path.exists(os.path.join(ROOT, name))]
+    listed = ["guides.json", "names.json"] + optional
     for name in listed:
         with open(os.path.join(ROOT, name), "rb") as fh:
             data = fh.read()
