@@ -12,18 +12,28 @@ uses its own built-in copy until a download passes its checks.
 | `guides.json` | The built-in public TV guides Veyra can add to a provider's guide list, in their default order, with the country each was made for and when Veyra turns it on by itself. |
 | `names.json` | Channel names and alternative names for the US, the UK, Canada, Australia, Ireland and New Zealand, used to match a provider's channel to a guide entry. |
 | `logos.json` | Where each channel logo lives in two GitHub logo collections, at a pinned commit: folder, file name, country, and call signs for local stations. File names only: no images are copied here. |
-| `lineups.json` | A city's cable channel numbers as a template for Veyra's Lineup: each number with a plain name and what finds the channel (iptv-org ids, call signs, other names, language). For now one lineup: Spectrum Los Angeles. |
+| `lineups.json` | A city's cable channel numbers as a template for Veyra's Lineup: each number with a plain name and what finds the channel (iptv-org ids, call signs, other names, language). Two fields are for the Android TV app only: `key`, a permanent name for the slot, and `more`, other names for its channel. For now one lineup: Spectrum Los Angeles. |
+
+Two more files are used only to build these, and Veyra never downloads them:
+
+- `scripts/names-extra.json`: channel names iptv-org lacks, edited by hand. `rebuild.py` adds them to
+  `names.json`.
+- `scripts/lineup-keys.json`: every permanent `key` ever given to a lineup's slot and the station it
+  stands for. `build-lineup.py` keeps it. Never remove or reuse a key: the Android app stores its
+  owner's changes to the Lineup under them.
 
 Nothing here is about any provider or person: no provider addresses, logins or channel lists.
 
 ## Changing it
 
-1. Edit `guides.json` by hand, refresh the names from iptv-org (step 2), move the logo
+1. Edit `guides.json` or `scripts/names-extra.json` by hand, refresh the names from iptv-org (step 2), move the logo
    collections to newer commits with `python3 -I scripts/build-logos.py` (it prints the commits used),
    or rebuild a lineup with `python3 -I scripts/build-lineup.py` (see the script for its input).
 2. Run `python3 -I scripts/rebuild.py` (add `--channels <path to channels.csv>` to rebuild
    `names.json` from a downloaded copy of iptv-org's `data/channels.csv`).
-   It checks `guides.json` and writes `manifest.json` with today's version.
+   It adds `scripts/names-extra.json` to `names.json`, checks `guides.json` and writes `manifest.json` with today's version.
+   After a change to the names, build the lineup again and then run `rebuild.py` once more: the
+   lineup's ids and `more` names come from `names.json`.
 3. Commit and push. Every copy of Veyra picks the change up within a day.
 
 A copy of Veyra built before a change keeps working: a manifest with a newer `schema` is ignored,
@@ -33,7 +43,8 @@ and a download that fails its checks falls back to the built-in copy.
 
 - **Channel names:** [iptv-org/database](https://github.com/iptv-org/database), `data/channels.csv`,
   released under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain
-  dedication). No attribution is required; it is given anyway, with thanks.
+  dedication). No attribution is required; it is given anyway, with thanks. A few names it lacks
+  are added by hand from `scripts/names-extra.json`.
 - **Guide addresses:** the guides themselves are published by their own projects and are not copied
   here, only their public addresses:
   - [EPGShare01](https://epgshare01.online) (United States, US local stations, US sports,

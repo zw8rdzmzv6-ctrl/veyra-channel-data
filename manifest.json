@@ -5,18 +5,18 @@
       "size": 2684
     },
     "lineups.json": {
-      "sha256": "e5af38e098c0747337af39a5c82216719abde790d8d248e2086e43d338ee6c97",
-      "size": 24230
+      "sha256": "128d3a1a4de97e5ac9a168a343574acb3e2000e2704024c19fdc9e8fc1647170",
+      "size": 32301
     },
     "logos.json": {
       "sha256": "33973d1124034d2e38c01a7de45f078f988e93efc2aebef9f4ee4ac9718a4b62",
       "size": 532274
     },
     "names.json": {
-      "sha256": "610385812b4d8ba10b313eacdaa27746f7ff5f729c05c3f5f1cad639be3d69b4",
-      "size": 430685
+      "sha256": "b5b9980e3ed19363a92f5324d60d59d69a6bac5d2463c78c5975ea3ee9a14870",
+      "size": 431177
     }
   },
   "schema": 1,
-  "version": 20261218
+  "version": 20261231
 }
