@@ -10,7 +10,10 @@
   https://github.com/iptv-org/database). Download channels.csv yourself first. Only the US,
   the UK, Canada, Australia, Ireland and New Zealand are kept: each channel's id, country, name
   and alternative names (closed channels too, since providers still carry their names).
-  Without --channels, names.json is kept exactly as it is, its own version included.
+  Without --channels, names.json is kept exactly as it is, its own version included, unless
+  scripts/names-extra.json adds something it doesn't have yet.
+- scripts/names-extra.json: names iptv-org lacks, edited by hand: {"i", "c", "n"} as in names.json.
+  They are added after the entry's own names, or as an entry of their own.
 - guides.json: edited by hand. This script checks it (https addresses, unique keys, known picks).
 - manifest.json: always written: the schema, the version (today by default) and every file's
   size and SHA-256. Veyra uses a downloaded copy only when every file matches its manifest entry
@@ -59,6 +62,26 @@ def build_names(path, version):
     }
 
 
+def add_extra(names):
+    """Adds scripts/names-extra.json to the names. Whether anything was new."""
+    with open(os.path.join(ROOT, "scripts", "names-extra.json"), encoding="utf-8") as fh:
+        extra = json.load(fh)
+    entries = {c["i"]: c for c in names["channels"]}
+    changed = False
+    for add in extra:
+        entry = entries.get(add["i"])
+        if entry is None:
+            entry = entries[add["i"]] = {"i": add["i"], "c": add["c"], "n": []}
+            names["channels"].append(entry)
+        elif entry["c"] != add["c"]:
+            sys.exit(f"names-extra.json: {add['i']} is a {entry['c']} channel in names.json, not {add['c']}")
+        new = [n for n in add["n"] if n not in entry["n"]]
+        entry["n"] += new
+        changed = changed or bool(new)
+    names["channels"].sort(key=lambda c: c["i"].lower())
+    return changed
+
+
 def check_guides(guides):
     keys = set()
     for guide in guides["guides"]:
@@ -97,12 +120,16 @@ def main():
 
     if args.channels:
         names = build_names(args.channels, args.version)
+        add_extra(names)
         write_json("names.json", names)
     else:
         # Kept as it is, its own version included: that version is part of every guide's match
         # stamp, so changing it without new names would make every saved guide match again.
         with open(os.path.join(ROOT, "names.json"), encoding="utf-8") as fh:
             names = json.load(fh)
+        if add_extra(names):
+            names["version"] = args.version
+            write_json("names.json", names)
 
     with open(os.path.join(ROOT, "guides.json"), encoding="utf-8") as fh:
         guides = json.load(fh)

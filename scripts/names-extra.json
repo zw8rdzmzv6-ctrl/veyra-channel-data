@@ -1,0 +1,8 @@
+[
+  {"i": "Univision.us", "c": "US", "n": ["Univision East", "Univision Network"]},
+  {"i": "UnivisionWest.us", "c": "US", "n": ["Univision West", "Univision Pacific", "Univision Network (Pacific)"]},
+  {"i": "UniMasWest.us", "c": "US", "n": ["UniMás West", "UniMás Pacific"]},
+  {"i": "KMEXDT.us", "c": "US", "n": ["KMEX-DT", "Univision Los Angeles", "Univision 34 Los Angeles"]},
+  {"i": "KVEADT.us", "c": "US", "n": ["KVEA-DT", "Telemundo Los Angeles", "Telemundo 52 Los Angeles"]},
+  {"i": "KFTRDT.us", "c": "US", "n": ["KFTR-DT", "UniMás Los Angeles", "UniMás 46 Los Angeles"]}
+]

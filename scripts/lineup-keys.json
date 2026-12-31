@@ -1,0 +1,2119 @@
+{
+ "us-spectrum-la": {
+  "KABC": {
+   "call": "KABC"
+  },
+  "KABC-2": {
+   "call": "KABC",
+   "sub": 2
+  },
+  "KAZA": {
+   "call": "KAZA"
+  },
+  "KBEH": {
+   "call": "KBEH"
+  },
+  "KBEH-3": {
+   "call": "KBEH",
+   "sub": 3
+  },
+  "KCAL": {
+   "call": "KCAL"
+  },
+  "KCBS": {
+   "call": "KCBS"
+  },
+  "KCBS-2": {
+   "call": "KCBS",
+   "sub": 2
+  },
+  "KCET": {
+   "call": "KCET"
+  },
+  "KCET-2": {
+   "call": "KCET",
+   "sub": 2
+  },
+  "KCET-3": {
+   "call": "KCET",
+   "sub": 3
+  },
+  "KCOP": {
+   "call": "KCOP"
+  },
+  "KCOP-2": {
+   "call": "KCOP",
+   "sub": 2
+  },
+  "KCOP-3": {
+   "call": "KCOP",
+   "sub": 3
+  },
+  "KDOC": {
+   "call": "KDOC"
+  },
+  "KFTR": {
+   "call": "KFTR"
+  },
+  "KFTR-2": {
+   "call": "KFTR",
+   "sub": 2
+  },
+  "KILM": {
+   "call": "KILM"
+  },
+  "KJLA": {
+   "call": "KJLA"
+  },
+  "KLCS": {
+   "call": "KLCS"
+  },
+  "KLCS-2": {
+   "call": "KLCS",
+   "sub": 2
+  },
+  "KLCS-3": {
+   "call": "KLCS",
+   "sub": 3
+  },
+  "KMEX": {
+   "call": "KMEX"
+  },
+  "KMEX-3": {
+   "call": "KMEX",
+   "sub": 3
+  },
+  "KNBC": {
+   "call": "KNBC"
+  },
+  "KNBC-2": {
+   "call": "KNBC",
+   "sub": 2
+  },
+  "KOCE": {
+   "call": "KOCE"
+  },
+  "KOCE-2": {
+   "call": "KOCE",
+   "sub": 2
+  },
+  "KOCE-3": {
+   "call": "KOCE",
+   "sub": 3
+  },
+  "KOCE-4": {
+   "call": "KOCE",
+   "sub": 4
+  },
+  "KOCE-5": {
+   "call": "KOCE",
+   "sub": 5
+  },
+  "KPXN": {
+   "call": "KPXN"
+  },
+  "KRCA": {
+   "call": "KRCA"
+  },
+  "KSCI": {
+   "call": "KSCI"
+  },
+  "KSCI-4": {
+   "call": "KSCI",
+   "sub": 4
+  },
+  "KTBN": {
+   "call": "KTBN"
+  },
+  "KTLA": {
+   "call": "KTLA"
+  },
+  "KTLA-2": {
+   "call": "KTLA",
+   "sub": 2
+  },
+  "KTTV": {
+   "call": "KTTV"
+  },
+  "KVEA": {
+   "call": "KVEA"
+  },
+  "KVEA-2": {
+   "call": "KVEA",
+   "sub": 2
+  },
+  "KVMD": {
+   "call": "KVMD"
+  },
+  "KWHY": {
+   "call": "KWHY"
+  },
+  "KWHY-2": {
+   "call": "KWHY",
+   "sub": 2
+  },
+  "KXLA": {
+   "call": "KXLA"
+  },
+  "ae.us": {
+   "ids": [
+    "AE.us"
+   ],
+   "names": [
+    "A&E"
+   ]
+  },
+  "amc.us": {
+   "ids": [
+    "AMC.us"
+   ],
+   "names": [
+    "AMC"
+   ]
+  },
+  "americanheroeschannel.us": {
+   "ids": [
+    "AmericanHeroesChannel.us"
+   ],
+   "names": [
+    "American Heroes Channel"
+   ]
+  },
+  "animalplanet.us": {
+   "ids": [
+    "AnimalPlanet.us"
+   ],
+   "names": [
+    "Animal Planet"
+   ]
+  },
+  "aspire.us": {
+   "ids": [
+    "Aspire.us"
+   ],
+   "names": [
+    "ASPiRE TV"
+   ]
+  },
+  "axstv.us": {
+   "ids": [
+    "AXSTV.us"
+   ],
+   "names": [
+    "AXS TV"
+   ]
+  },
+  "babyfirst.us": {
+   "ids": [
+    "BabyFirst.us"
+   ],
+   "names": [
+    "Baby First TV"
+   ]
+  },
+  "bandamaxusa.us": {
+   "ids": [
+    "BandamaxUSA.us"
+   ],
+   "names": [
+    "Bandamax"
+   ]
+  },
+  "bbcamerica.us": {
+   "ids": [
+    "BBCAmerica.us"
+   ],
+   "names": [
+    "BBC America"
+   ]
+  },
+  "beinsportsusa.us": {
+   "ids": [
+    "beINSportsUSA.us"
+   ],
+   "names": [
+    "beIN Sports"
+   ]
+  },
+  "bet.us": {
+   "ids": [
+    "BET.us"
+   ],
+   "names": [
+    "BET"
+   ]
+  },
+  "bether.us": {
+   "ids": [
+    "BETHer.us"
+   ],
+   "names": [
+    "BET Her"
+   ]
+  },
+  "betjams.us": {
+   "ids": [
+    "BETJams.us"
+   ],
+   "names": [
+    "BET Jams"
+   ]
+  },
+  "betsoul.us": {
+   "ids": [
+    "BETSoul.us"
+   ],
+   "names": [
+    "BET Soul"
+   ]
+  },
+  "bigtennetwork.us": {
+   "ids": [
+    "BigTenNetwork.us"
+   ],
+   "names": [
+    "Big Ten Network"
+   ]
+  },
+  "bloombergtv.us": {
+   "ids": [
+    "BloombergTV.us"
+   ],
+   "names": [
+    "Bloomberg TV"
+   ]
+  },
+  "boomerang.us": {
+   "ids": [
+    "Boomerang.us"
+   ],
+   "names": [
+    "Boomerang"
+   ]
+  },
+  "bravo.us": {
+   "ids": [
+    "Bravo.us"
+   ],
+   "names": [
+    "Bravo"
+   ]
+  },
+  "byutv.us": {
+   "ids": [
+    "BYUTV.us"
+   ],
+   "names": [
+    "BYUtv"
+   ]
+  },
+  "canalsur.us": {
+   "ids": [
+    "CanalSUR.us"
+   ],
+   "names": [
+    "Canal Sur"
+   ]
+  },
+  "cartoonnetwork.us": {
+   "ids": [
+    "CartoonNetwork.us"
+   ],
+   "names": [
+    "Cartoon Network"
+   ]
+  },
+  "cbssportsnetworkusa.us": {
+   "ids": [
+    "CBSSportsNetworkUSA.us"
+   ],
+   "names": [
+    "CBS Sports Network"
+   ]
+  },
+  "centroamericatv.us": {
+   "ids": [
+    "CentroamericaTV.us"
+   ],
+   "names": [
+    "CentroAmérica TV"
+   ]
+  },
+  "cinelatino.us": {
+   "ids": [
+    "CineLatino.us"
+   ],
+   "names": [
+    "Cinelatino"
+   ]
+  },
+  "cinemax.us": {
+   "ids": [
+    "Cinemax.us"
+   ],
+   "names": [
+    "Cinemax"
+   ]
+  },
+  "cinemaxaction.us": {
+   "ids": [
+    "CinemaxAction.us"
+   ],
+   "names": [
+    "Cinemax Action"
+   ]
+  },
+  "cinemaxclassics.us": {
+   "ids": [
+    "CinemaxClassics.us"
+   ],
+   "names": [
+    "Cinemax Classics"
+   ]
+  },
+  "cinemaxhits.us": {
+   "ids": [
+    "CinemaxHits.us"
+   ],
+   "names": [
+    "Cinemax Hits"
+   ]
+  },
+  "cinemexicano.us": {
+   "ids": [
+    "CineMexicano.us"
+   ],
+   "names": [
+    "Cine Mexicano"
+   ]
+  },
+  "cmt.us": {
+   "ids": [
+    "CMT.us"
+   ],
+   "names": [
+    "CMT"
+   ]
+  },
+  "cnbc.us": {
+   "ids": [
+    "CNBC.us"
+   ],
+   "names": [
+    "CNBC"
+   ]
+  },
+  "cnbcworld.us": {
+   "ids": [
+    "CNBCWorld.us"
+   ],
+   "names": [
+    "CNBC World"
+   ]
+  },
+  "cnn.us": {
+   "ids": [
+    "CNN.us"
+   ],
+   "names": [
+    "CNN"
+   ]
+  },
+  "cnnenespanol.us": {
+   "ids": [
+    "CNNenEspanol.us"
+   ],
+   "names": [
+    "CNN Español"
+   ]
+  },
+  "comedycentral.us": {
+   "ids": [
+    "ComedyCentral.us"
+   ],
+   "names": [
+    "Comedy Central"
+   ]
+  },
+  "cookingchannel.us": {
+   "ids": [
+    "CookingChannel.us"
+   ],
+   "names": [
+    "Cooking Channel"
+   ]
+  },
+  "crimeplusinvestigation.us": {
+   "ids": [
+    "CrimePlusInvestigation.us"
+   ],
+   "names": [
+    "Crime + Investigation"
+   ]
+  },
+  "cspan.us": {
+   "ids": [
+    "CSPAN.us"
+   ],
+   "names": [
+    "C-SPAN"
+   ]
+  },
+  "cspan2.us": {
+   "ids": [
+    "CSPAN2.us"
+   ],
+   "names": [
+    "C-SPAN 2"
+   ]
+  },
+  "cspan3.us": {
+   "ids": [
+    "CSPAN3.us"
+   ],
+   "names": [
+    "C-SPAN 3"
+   ]
+  },
+  "depeliculaus.us": {
+   "ids": [
+    "DePeliculaUS.us"
+   ],
+   "names": [
+    "De Pelicula"
+   ]
+  },
+  "destinationamerica.us": {
+   "ids": [
+    "DestinationAmerica.us"
+   ],
+   "names": [
+    "Destination America"
+   ]
+  },
+  "discoverychannel.us": {
+   "ids": [
+    "DiscoveryChannel.us"
+   ],
+   "names": [
+    "Discovery Channel"
+   ]
+  },
+  "discoveryenespanol.us": {
+   "ids": [
+    "DiscoveryenEspanol.us"
+   ],
+   "names": [
+    "Discovery en Espanol"
+   ]
+  },
+  "discoveryfamilia.us": {
+   "ids": [
+    "DiscoveryFamilia.us"
+   ],
+   "names": [
+    "Discovery Familia"
+   ]
+  },
+  "discoveryfamily.us": {
+   "ids": [
+    "DiscoveryFamily.us"
+   ],
+   "names": [
+    "Discovery Family Channel"
+   ]
+  },
+  "discoverylife.us": {
+   "ids": [
+    "DiscoveryLife.us"
+   ],
+   "names": [
+    "Discovery Life Channel"
+   ]
+  },
+  "discoveryturbo.us": {
+   "ids": [
+    "DiscoveryTurbo.us"
+   ],
+   "names": [
+    "Discovery Turbo"
+   ]
+  },
+  "disneychannel.us": {
+   "ids": [
+    "DisneyChannel.us"
+   ],
+   "names": [
+    "Disney"
+   ]
+  },
+  "disneyjunior.us": {
+   "ids": [
+    "DisneyJunior.us"
+   ],
+   "names": [
+    "Disney Junior"
+   ]
+  },
+  "disneyxd.us": {
+   "ids": [
+    "DisneyXD.us"
+   ],
+   "names": [
+    "Disney XD"
+   ]
+  },
+  "e.us": {
+   "ids": [
+    "E.us"
+   ],
+   "names": [
+    "E!"
+   ]
+  },
+  "elrey.us": {
+   "ids": [
+    "ElRey.us"
+   ],
+   "names": [
+    "El Rey Network"
+   ]
+  },
+  "enlacetbn.us": {
+   "ids": [
+    "EnlaceTBN.us"
+   ],
+   "names": [
+    "Enlace"
+   ]
+  },
+  "espn.us": {
+   "ids": [
+    "ESPN.us"
+   ],
+   "names": [
+    "ESPN"
+   ]
+  },
+  "espn2.us": {
+   "ids": [
+    "ESPN2.us"
+   ],
+   "names": [
+    "ESPN2"
+   ]
+  },
+  "espndeportes.us": {
+   "ids": [
+    "ESPNDeportes.us"
+   ],
+   "names": [
+    "ESPN Deportes"
+   ]
+  },
+  "espnews.us": {
+   "ids": [
+    "ESPNews.us"
+   ],
+   "names": [
+    "ESPN News"
+   ]
+  },
+  "espnu.us": {
+   "ids": [
+    "ESPNU.us"
+   ],
+   "names": [
+    "ESPN U"
+   ]
+  },
+  "estudio5.us": {
+   "ids": [
+    "Estudio5.us"
+   ],
+   "names": [
+    "Estudio 5"
+   ]
+  },
+  "ewtn.us": {
+   "ids": [
+    "EWTN.us"
+   ],
+   "names": [
+    "EWTN"
+   ]
+  },
+  "fanduelsportsnetworksocal.us": {
+   "ids": [
+    "FanDuelSportsNetworkSoCal.us"
+   ],
+   "names": [
+    "FanDuel Sports Network SoCal"
+   ]
+  },
+  "fanduelsportsnetworkwest.us": {
+   "ids": [
+    "FanDuelSportsNetworkWest.us"
+   ],
+   "names": [
+    "FanDuel Sports Network West"
+   ]
+  },
+  "fandueltv.us": {
+   "ids": [
+    "FanDuelTV.us"
+   ],
+   "names": [
+    "FanDuel TV"
+   ]
+  },
+  "flix.us": {
+   "ids": [
+    "Flix.us"
+   ],
+   "names": [
+    "FLIX"
+   ]
+  },
+  "fm.us": {
+   "ids": [
+    "FM.us"
+   ],
+   "names": [
+    "FM"
+   ]
+  },
+  "foodnetwork.us": {
+   "ids": [
+    "FoodNetwork.us"
+   ],
+   "names": [
+    "Food Network"
+   ]
+  },
+  "foxbusinessnetwork.us": {
+   "ids": [
+    "FoxBusinessNetwork.us"
+   ],
+   "names": [
+    "Fox Business"
+   ]
+  },
+  "foxdeportes.us": {
+   "ids": [
+    "FoxDeportes.us"
+   ],
+   "names": [
+    "Fox Deportes"
+   ]
+  },
+  "foxnewschannel.us": {
+   "ids": [
+    "FoxNewsChannel.us"
+   ],
+   "names": [
+    "Fox News"
+   ]
+  },
+  "foxsoccerplus.us": {
+   "ids": [
+    "FoxSoccerPlus.us"
+   ],
+   "names": [
+    "FOX Soccer Plus"
+   ]
+  },
+  "foxsports1.us": {
+   "ids": [
+    "FoxSports1.us"
+   ],
+   "names": [
+    "Fox Sports 1"
+   ]
+  },
+  "foxsports2.us": {
+   "ids": [
+    "FoxSports2.us"
+   ],
+   "names": [
+    "Fox Sports 2"
+   ]
+  },
+  "freeform.us": {
+   "ids": [
+    "Freeform.us"
+   ],
+   "names": [
+    "Freeform"
+   ]
+  },
+  "fuse.us": {
+   "ids": [
+    "Fuse.us"
+   ],
+   "names": [
+    "FUSE TV"
+   ]
+  },
+  "fusion.us": {
+   "ids": [
+    "Fusion.us"
+   ],
+   "names": [
+    "Fusion"
+   ]
+  },
+  "fx.us": {
+   "ids": [
+    "FX.us"
+   ],
+   "names": [
+    "FX"
+   ]
+  },
+  "fxmoviechannel.us": {
+   "ids": [
+    "FXMovieChannel.us"
+   ],
+   "names": [
+    "FX Movie Channel"
+   ]
+  },
+  "fxx.us": {
+   "ids": [
+    "FXX.us"
+   ],
+   "names": [
+    "FXX"
+   ]
+  },
+  "fyi.us": {
+   "ids": [
+    "FYI.us"
+   ],
+   "names": [
+    "FYI"
+   ]
+  },
+  "galavision.us": {
+   "ids": [
+    "Galavision.us"
+   ],
+   "names": [
+    "Galavision"
+   ]
+  },
+  "gameshownetwork.us": {
+   "ids": [
+    "GameShowNetwork.us"
+   ],
+   "names": [
+    "Game Show Network"
+   ]
+  },
+  "gemshoppingnetwork.us": {
+   "ids": [
+    "GemShoppingNetwork.us"
+   ],
+   "names": [
+    "Gem Shopping Network"
+   ]
+  },
+  "golfchannel.us": {
+   "ids": [
+    "GolfChannel.us"
+   ],
+   "names": [
+    "Golf Channel"
+   ]
+  },
+  "goltvusa.us": {
+   "ids": [
+    "GolTVUSA.us"
+   ],
+   "names": [
+    "Gol TV"
+   ]
+  },
+  "greatamericanfamily.us": {
+   "ids": [
+    "GreatAmericanFamily.us"
+   ],
+   "names": [
+    "GAC Family"
+   ]
+  },
+  "hallmarkchannel.us": {
+   "ids": [
+    "HallmarkChannel.us"
+   ],
+   "names": [
+    "Hallmark"
+   ]
+  },
+  "hallmarkmystery.us": {
+   "ids": [
+    "HallmarkMystery.us"
+   ],
+   "names": [
+    "Hallmark Mystery"
+   ]
+  },
+  "hbo.us": {
+   "ids": [
+    "HBO.us"
+   ],
+   "names": [
+    "HBO"
+   ]
+  },
+  "hbocomedy.us": {
+   "ids": [
+    "HBOComedy.us"
+   ],
+   "names": [
+    "HBO Comedy"
+   ]
+  },
+  "hbodrama.us": {
+   "ids": [
+    "HBODrama.us"
+   ],
+   "names": [
+    "HBO Drama"
+   ]
+  },
+  "hbohits.us": {
+   "ids": [
+    "HBOHits.us"
+   ],
+   "names": [
+    "HBO Hits"
+   ]
+  },
+  "hbolatino.us": {
+   "ids": [
+    "HBOLatino.us"
+   ],
+   "names": [
+    "HBO Latino"
+   ]
+  },
+  "hbomovies.us": {
+   "ids": [
+    "HBOMovies.us"
+   ],
+   "names": [
+    "HBO Movies"
+   ]
+  },
+  "hdnetmovies.us": {
+   "ids": [
+    "HDNetMovies.us"
+   ],
+   "names": [
+    "HDNet Movies"
+   ]
+  },
+  "heroesicons.us": {
+   "ids": [
+    "HeroesIcons.us"
+   ],
+   "names": [
+    "Heroes & Icons"
+   ]
+  },
+  "hgtv.us": {
+   "ids": [
+    "HGTV.us"
+   ],
+   "names": [
+    "HGTV"
+   ]
+  },
+  "history.us": {
+   "ids": [
+    "History.us"
+   ],
+   "names": [
+    "History"
+   ]
+  },
+  "hitn.us": {
+   "ids": [
+    "HITN.us"
+   ],
+   "names": [
+    "HITN"
+   ]
+  },
+  "hln.us": {
+   "ids": [
+    "HLN.us"
+   ],
+   "names": [
+    "HLN"
+   ]
+  },
+  "hsn.us": {
+   "ids": [
+    "HSN.us"
+   ],
+   "names": [
+    "HSN"
+   ]
+  },
+  "hsn2.us": {
+   "ids": [
+    "HSN2.us"
+   ],
+   "names": [
+    "HSN 2"
+   ]
+  },
+  "ifc.us": {
+   "ids": [
+    "IFC.us"
+   ],
+   "names": [
+    "IFC"
+   ]
+  },
+  "impactnetwork.us": {
+   "ids": [
+    "ImpactNetwork.us"
+   ],
+   "names": [
+    "Impact Television Network"
+   ]
+  },
+  "indieplex.us": {
+   "ids": [
+    "IndiePlex.us"
+   ],
+   "names": [
+    "INDIEplex"
+   ]
+  },
+  "insp.us": {
+   "ids": [
+    "INSP.us"
+   ],
+   "names": [
+    "INSP"
+   ]
+  },
+  "investigationdiscovery.us": {
+   "ids": [
+    "InvestigationDiscovery.us"
+   ],
+   "names": [
+    "Investigation Discovery"
+   ]
+  },
+  "jewelrytv.us": {
+   "ids": [
+    "JewelryTV.us"
+   ],
+   "names": [
+    "Jewelry Television"
+   ]
+  },
+  "jewishlifetelevision.us": {
+   "ids": [
+    "JewishLifeTelevision.us"
+   ],
+   "names": [
+    "Jewish Life Television"
+   ]
+  },
+  "lifetime.us": {
+   "ids": [
+    "Lifetime.us"
+   ],
+   "names": [
+    "Lifetime"
+   ]
+  },
+  "lifetimemovies.us": {
+   "ids": [
+    "LifetimeMovies.us"
+   ],
+   "names": [
+    "Lifetime Movies"
+   ]
+  },
+  "lifetimerealwomen.us": {
+   "ids": [
+    "LifetimeRealWomen.us"
+   ],
+   "names": [
+    "Lifetime Real Women"
+   ]
+  },
+  "logo.us": {
+   "ids": [
+    "Logo.us"
+   ],
+   "names": [
+    "LOGO"
+   ]
+  },
+  "magnolianetwork.us": {
+   "ids": [
+    "MagnoliaNetwork.us"
+   ],
+   "names": [
+    "Magnolia"
+   ]
+  },
+  "mgmplus.us": {
+   "ids": [
+    "MGMPlus.us"
+   ],
+   "names": [
+    "MGM+"
+   ]
+  },
+  "mgmplusdrivein.us": {
+   "ids": [
+    "MGMPlusDriveIn.us"
+   ],
+   "names": [
+    "MGM+ Drive-In"
+   ]
+  },
+  "mgmplushits.us": {
+   "ids": [
+    "MGMPlusHits.us"
+   ],
+   "names": [
+    "MGM+ Hits"
+   ]
+  },
+  "mgmplusmarquee.us": {
+   "ids": [
+    "MGMPlusMarquee.us"
+   ],
+   "names": [
+    "MGM+ Marquee"
+   ]
+  },
+  "militaryhistory.us": {
+   "ids": [
+    "MilitaryHistory.us"
+   ],
+   "names": [
+    "Military History"
+   ]
+  },
+  "mlbnetwork.us": {
+   "ids": [
+    "MLBNetwork.us"
+   ],
+   "names": [
+    "MLB Network"
+   ]
+  },
+  "motortrend.us": {
+   "ids": [
+    "MotorTrend.us"
+   ],
+   "names": [
+    "Motor Trend HD"
+   ]
+  },
+  "movieplex.us": {
+   "ids": [
+    "MoviePlex.us"
+   ],
+   "names": [
+    "MOVIEplex"
+   ]
+  },
+  "msnow.us": {
+   "ids": [
+    "MSNOW.us"
+   ],
+   "names": [
+    "MS NOW"
+   ]
+  },
+  "mtv2.us": {
+   "ids": [
+    "MTV2.us"
+   ],
+   "names": [
+    "MTV2"
+   ]
+  },
+  "mtvclassic.us": {
+   "ids": [
+    "MTVClassic.us"
+   ],
+   "names": [
+    "MTV Classic"
+   ]
+  },
+  "mtvlive.us": {
+   "ids": [
+    "MTVLive.us"
+   ],
+   "names": [
+    "MTV Live"
+   ]
+  },
+  "mtvtr3s.us": {
+   "ids": [
+    "MTVTr3s.us"
+   ],
+   "names": [
+    "MTV Tr3s"
+   ]
+  },
+  "name:antena3internacional": {
+   "ids": [],
+   "names": [
+    "Antena 3 Internacional"
+   ]
+  },
+  "name:aplauso": {
+   "ids": [],
+   "names": [
+    "Aplauso"
+   ]
+  },
+  "name:atresseries": {
+   "ids": [],
+   "names": [
+    "Atres Series"
+   ]
+  },
+  "name:aymsports": {
+   "ids": [],
+   "names": [
+    "AYM Sports"
+   ]
+  },
+  "name:babyfirsttvespanol": {
+   "ids": [],
+   "names": [
+    "Baby First TV Espanol"
+   ]
+  },
+  "name:babytv": {
+   "ids": [],
+   "names": [
+    "Baby TV"
+   ]
+  },
+  "name:bbcnews": {
+   "ids": [],
+   "names": [
+    "BBC News"
+   ]
+  },
+  "name:beinsportsenespanol": {
+   "ids": [],
+   "names": [
+    "beIN Sports en Español"
+   ]
+  },
+  "name:canaloncemexico": {
+   "ids": [],
+   "names": [
+    "Canal Once (Mexico)"
+   ]
+  },
+  "name:caracoltvinternacional": {
+   "ids": [],
+   "names": [
+    "Caracol TV Internacional"
+   ]
+  },
+  "name:cartoonnetworkespanol": {
+   "ids": [],
+   "names": [
+    "Cartoon Network Espanol"
+   ]
+  },
+  "name:cinemaxspanish": {
+   "ids": [],
+   "names": [
+    "Cinemax Spanish"
+   ]
+  },
+  "name:depeliculaclasico": {
+   "ids": [],
+   "names": [
+    "De Pelicula Clasico"
+   ]
+  },
+  "name:ewtnespanol": {
+   "ids": [],
+   "names": [
+    "EWTN Espanol"
+   ]
+  },
+  "name:forotv": {
+   "ids": [],
+   "names": [
+    "FOROtv"
+   ]
+  },
+  "name:i24news": {
+   "ids": [],
+   "names": [
+    "i24news"
+   ]
+  },
+  "name:jewishbroadcastingservice": {
+   "ids": [],
+   "names": [
+    "Jewish Broadcasting Service"
+   ]
+  },
+  "name:mexico22": {
+   "ids": [],
+   "names": [
+    "Mexico 22"
+   ]
+  },
+  "name:multimedios": {
+   "ids": [],
+   "names": [
+    "Multimedios"
+   ]
+  },
+  "name:rcnnuestratele": {
+   "ids": [],
+   "names": [
+    "RCN Nuestra Tele"
+   ]
+  },
+  "name:sonlifenetwork": {
+   "ids": [],
+   "names": [
+    "SonLife Network"
+   ]
+  },
+  "name:supercanalcaribe": {
+   "ids": [],
+   "names": [
+    "Super Canal Caribe"
+   ]
+  },
+  "name:teleelsalvador": {
+   "ids": [],
+   "names": [
+    "Tele El Salvador"
+   ]
+  },
+  "name:teleformula": {
+   "ids": [],
+   "names": [
+    "Teleformula"
+   ]
+  },
+  "name:telehit": {
+   "ids": [],
+   "names": [
+    "Telehit"
+   ]
+  },
+  "name:telemicrocanal5": {
+   "ids": [],
+   "names": [
+    "Telemicro - Canal 5"
+   ]
+  },
+  "name:tvchile": {
+   "ids": [],
+   "names": [
+    "TV Chile"
+   ]
+  },
+  "name:tveinternacional": {
+   "ids": [],
+   "names": [
+    "TVE Internacional"
+   ]
+  },
+  "name:univisiontelenovelas": {
+   "ids": [],
+   "names": [
+    "Univision Telenovelas"
+   ]
+  },
+  "name:usarmenia": {
+   "ids": [],
+   "names": [
+    "US Armenia"
+   ]
+  },
+  "name:videorola": {
+   "ids": [],
+   "names": [
+    "Video Rola"
+   ]
+  },
+  "name:wapaamerica": {
+   "ids": [],
+   "names": [
+    "Wapa America"
+   ]
+  },
+  "nasatvpublic.us": {
+   "ids": [
+    "NASATVPublic.us"
+   ],
+   "names": [
+    "NASA TV"
+   ]
+  },
+  "natgeomundo.us": {
+   "ids": [
+    "NatGeoMundo.us"
+   ],
+   "names": [
+    "National Geographic Mundo"
+   ]
+  },
+  "nationalgeographic.us": {
+   "ids": [
+    "NationalGeographic.us"
+   ],
+   "names": [
+    "National Geographic"
+   ]
+  },
+  "nationalgeographicwild.us": {
+   "ids": [
+    "NationalGeographicWild.us"
+   ],
+   "names": [
+    "National Geographic Wild"
+   ]
+  },
+  "nbatv.us": {
+   "ids": [
+    "NBATV.us"
+   ],
+   "names": [
+    "NBA TV"
+   ]
+  },
+  "nbcsn.us": {
+   "ids": [
+    "NBCSN.us"
+   ],
+   "names": [
+    "NBC Sports Network"
+   ]
+  },
+  "nbcuniverso.us": {
+   "ids": [
+    "NBCUniverso.us"
+   ],
+   "names": [
+    "NBC Universo"
+   ]
+  },
+  "newsmaxtv.us": {
+   "ids": [
+    "NewsmaxTV.us"
+   ],
+   "names": [
+    "NewsMax TV"
+   ]
+  },
+  "newsnation.us": {
+   "ids": [
+    "NewsNation.us"
+   ],
+   "names": [
+    "NewsNation"
+   ]
+  },
+  "nflnetwork.us": {
+   "ids": [
+    "NFLNetwork.us"
+   ],
+   "names": [
+    "NFL Network"
+   ]
+  },
+  "nhlnetwork.us": {
+   "ids": [
+    "NHLNetwork.us"
+   ],
+   "names": [
+    "NHL Network"
+   ]
+  },
+  "nickelodeon.us": {
+   "ids": [
+    "Nickelodeon.us"
+   ],
+   "names": [
+    "Nickelodeon"
+   ]
+  },
+  "nickjr.us": {
+   "ids": [
+    "NickJr.us"
+   ],
+   "names": [
+    "Nick Jr."
+   ]
+  },
+  "nickmusic.us": {
+   "ids": [
+    "NickMusic.us"
+   ],
+   "names": [
+    "NickMusic"
+   ]
+  },
+  "nicktoons.us": {
+   "ids": [
+    "Nicktoons.us"
+   ],
+   "names": [
+    "Nicktoons"
+   ]
+  },
+  "olympicchannelusa.us": {
+   "ids": [
+    "OlympicChannelUSA.us"
+   ],
+   "names": [
+    "Olympic Channel"
+   ]
+  },
+  "outdoorchannel.us": {
+   "ids": [
+    "OutdoorChannel.us"
+   ],
+   "names": [
+    "Outdoor Channel"
+   ]
+  },
+  "ovation.us": {
+   "ids": [
+    "Ovation.us"
+   ],
+   "names": [
+    "Ovation"
+   ]
+  },
+  "own.us": {
+   "ids": [
+    "OWN.us"
+   ],
+   "names": [
+    "Oprah Winfrey Network"
+   ]
+  },
+  "oxygentruecrime.us": {
+   "ids": [
+    "OxygenTrueCrime.us"
+   ],
+   "names": [
+    "Oxygen True Crime"
+   ]
+  },
+  "paramountnetwork.us": {
+   "ids": [
+    "ParamountNetwork.us"
+   ],
+   "names": [
+    "Paramount Network"
+   ]
+  },
+  "pop.us": {
+   "ids": [
+    "Pop.us"
+   ],
+   "names": [
+    "POP"
+   ]
+  },
+  "qvc.us": {
+   "ids": [
+    "QVC.us"
+   ],
+   "names": [
+    "QVC"
+   ]
+  },
+  "qvc2.us": {
+   "ids": [
+    "QVC2.us"
+   ],
+   "names": [
+    "QVC2"
+   ]
+  },
+  "racernetwork.us": {
+   "ids": [
+    "RacerNetwork.us"
+   ],
+   "names": [
+    "RACER Network"
+   ]
+  },
+  "reelz.us": {
+   "ids": [
+    "Reelz.us"
+   ],
+   "names": [
+    "Reelz"
+   ]
+  },
+  "retroplex.us": {
+   "ids": [
+    "RetroPlex.us"
+   ],
+   "names": [
+    "RETROplex"
+   ]
+  },
+  "revolt.us": {
+   "ids": [
+    "Revolt.us"
+   ],
+   "names": [
+    "Revolt TV"
+   ]
+  },
+  "rfdtv.us": {
+   "ids": [
+    "RFDTV.us"
+   ],
+   "names": [
+    "RFD-TV"
+   ]
+  },
+  "science.us": {
+   "ids": [
+    "Science.us"
+   ],
+   "names": [
+    "Science"
+   ]
+  },
+  "scrippsnews.us": {
+   "ids": [
+    "ScrippsNews.us"
+   ],
+   "names": [
+    "Scripps News"
+   ]
+  },
+  "secnetwork.us": {
+   "ids": [
+    "SECNetwork.us"
+   ],
+   "names": [
+    "SEC Network"
+   ]
+  },
+  "semillitastv.us": {
+   "ids": [
+    "SemillitasTV.us"
+   ],
+   "names": [
+    "Semillitas TV"
+   ]
+  },
+  "shophq.us": {
+   "ids": [
+    "ShopHQ.us"
+   ],
+   "names": [
+    "ShopHQ"
+   ]
+  },
+  "shoplc.us": {
+   "ids": [
+    "ShopLC.us"
+   ],
+   "names": [
+    "Shop LC"
+   ]
+  },
+  "showtime.us": {
+   "ids": [
+    "Showtime.us"
+   ],
+   "names": [
+    "Paramount+ with Showtime"
+   ]
+  },
+  "showtime2.us": {
+   "ids": [
+    "Showtime2.us"
+   ],
+   "names": [
+    "Showtime 2"
+   ]
+  },
+  "showtimeextreme.us": {
+   "ids": [
+    "ShowtimeExtreme.us"
+   ],
+   "names": [
+    "Showtime Extreme"
+   ]
+  },
+  "showtimeshowcase.us": {
+   "ids": [
+    "ShowtimeShowcase.us"
+   ],
+   "names": [
+    "Showtime Showcase"
+   ]
+  },
+  "shoxbet.us": {
+   "ids": [
+    "ShoxBet.us"
+   ],
+   "names": [
+    "SHOXBET"
+   ]
+  },
+  "smithsonianchannel.us": {
+   "ids": [
+    "SmithsonianChannel.us"
+   ],
+   "names": [
+    "Smithsonian Channel"
+   ]
+  },
+  "sorpresa.us": {
+   "ids": [
+    "Sorpresa.us"
+   ],
+   "names": [
+    "¡Sorpresa!"
+   ]
+  },
+  "spectrumsportsnet.us": {
+   "ids": [
+    "SpectrumSportsNet.us"
+   ],
+   "names": [
+    "Spectrum SportsNet (Lakers)"
+   ]
+  },
+  "spectrumsportsnetla.us": {
+   "ids": [
+    "SpectrumSportsNetLA.us"
+   ],
+   "names": [
+    "Spectrum SportsNet LA"
+   ]
+  },
+  "starz.us": {
+   "ids": [
+    "Starz.us"
+   ],
+   "names": [
+    "Starz"
+   ]
+  },
+  "starzcinema.us": {
+   "ids": [
+    "StarzCinema.us"
+   ],
+   "names": [
+    "Starz Cinema"
+   ]
+  },
+  "starzedge.us": {
+   "ids": [
+    "StarzEdge.us"
+   ],
+   "names": [
+    "Starz Edge"
+   ]
+  },
+  "starzencore.us": {
+   "ids": [
+    "StarzEncore.us"
+   ],
+   "names": [
+    "Starz Encore"
+   ]
+  },
+  "starzencoreaction.us": {
+   "ids": [
+    "StarzEncoreAction.us"
+   ],
+   "names": [
+    "Starz Encore Action"
+   ]
+  },
+  "starzencoreblack.us": {
+   "ids": [
+    "StarzEncoreBlack.us"
+   ],
+   "names": [
+    "Starz Encore Black"
+   ]
+  },
+  "starzencoreclassic.us": {
+   "ids": [
+    "StarzEncoreClassic.us"
+   ],
+   "names": [
+    "Starz Encore Classic"
+   ]
+  },
+  "starzencorefamily.us": {
+   "ids": [
+    "StarzEncoreFamily.us"
+   ],
+   "names": [
+    "Starz Encore Family"
+   ]
+  },
+  "starzencoresuspense.us": {
+   "ids": [
+    "StarzEncoreSuspense.us"
+   ],
+   "names": [
+    "Starz Encore Suspense"
+   ]
+  },
+  "starzencorewesterns.us": {
+   "ids": [
+    "StarzEncoreWesterns.us"
+   ],
+   "names": [
+    "Starz Encore Westerns"
+   ]
+  },
+  "starzinblack.us": {
+   "ids": [
+    "StarzInBlack.us"
+   ],
+   "names": [
+    "Starz In Black"
+   ]
+  },
+  "starzkidsfamily.us": {
+   "ids": [
+    "StarzKidsFamily.us"
+   ],
+   "names": [
+    "Starz Kids & Family"
+   ]
+  },
+  "sundancetv.us": {
+   "ids": [
+    "SundanceTV.us"
+   ],
+   "names": [
+    "SundanceTV"
+   ]
+  },
+  "syfy.us": {
+   "ids": [
+    "SYFY.us"
+   ],
+   "names": [
+    "Syfy"
+   ]
+  },
+  "tbninspire.us": {
+   "ids": [
+    "TBNInspire.us"
+   ],
+   "names": [
+    "TBN Inspire"
+   ]
+  },
+  "tbs.us": {
+   "ids": [
+    "TBS.us"
+   ],
+   "names": [
+    "TBS"
+   ]
+  },
+  "tcm.us": {
+   "ids": [
+    "TCM.us"
+   ],
+   "names": [
+    "TCM"
+   ]
+  },
+  "teennick.us": {
+   "ids": [
+    "TeenNick.us"
+   ],
+   "names": [
+    "TeenNick"
+   ]
+  },
+  "televisiondominicana.us": {
+   "ids": [
+    "TelevisionDominicana.us"
+   ],
+   "names": [
+    "Television Dominicana"
+   ]
+  },
+  "tennischannel.us": {
+   "ids": [
+    "TennisChannel.us"
+   ],
+   "names": [
+    "The Tennis Channel"
+   ]
+  },
+  "theafricachannel.us": {
+   "ids": [
+    "TheAfricaChannel.us"
+   ],
+   "names": [
+    "The Africa Channel"
+   ]
+  },
+  "thecowboychannel.us": {
+   "ids": [
+    "TheCowboyChannel.us"
+   ],
+   "names": [
+    "The Cowboy Channel"
+   ]
+  },
+  "themoviechannel.us": {
+   "ids": [
+    "TheMovieChannel.us"
+   ],
+   "names": [
+    "TMC"
+   ]
+  },
+  "themoviechannelxtra.us": {
+   "ids": [
+    "TheMovieChannelXtra.us"
+   ],
+   "names": [
+    "TMC Xtra"
+   ]
+  },
+  "theweatherchannel.us": {
+   "ids": [
+    "TheWeatherChannel.us"
+   ],
+   "names": [
+    "The Weather Channel"
+   ]
+  },
+  "thewordnetwork.us": {
+   "ids": [
+    "TheWordNetwork.us"
+   ],
+   "names": [
+    "The Word Network"
+   ]
+  },
+  "tlc.us": {
+   "ids": [
+    "TLC.us"
+   ],
+   "names": [
+    "TLC"
+   ]
+  },
+  "tnt.us": {
+   "ids": [
+    "TNT.us"
+   ],
+   "names": [
+    "TNT"
+   ]
+  },
+  "travelchannel.us": {
+   "ids": [
+    "TravelChannel.us"
+   ],
+   "names": [
+    "Travel"
+   ]
+  },
+  "trutv.us": {
+   "ids": [
+    "truTV.us"
+   ],
+   "names": [
+    "truTV"
+   ]
+  },
+  "tudn.us": {
+   "ids": [
+    "TUDN.us"
+   ],
+   "names": [
+    "TUDN"
+   ]
+  },
+  "tvland.us": {
+   "ids": [
+    "TVLand.us"
+   ],
+   "names": [
+    "TV Land"
+   ]
+  },
+  "tvone.us": {
+   "ids": [
+    "TVOne.us"
+   ],
+   "names": [
+    "TV One"
+   ]
+  },
+  "ultracine.us": {
+   "ids": [
+    "UltraCine.us"
+   ],
+   "names": [
+    "Ultra Cine"
+   ]
+  },
+  "ultraclasico.us": {
+   "ids": [
+    "UltraClasico.us"
+   ],
+   "names": [
+    "Ultra Clasico"
+   ]
+  },
+  "ultradocu.us": {
+   "ids": [
+    "UltraDocu.us"
+   ],
+   "names": [
+    "Ultra Docu"
+   ]
+  },
+  "ultrafamilia.us": {
+   "ids": [
+    "UltraFamilia.us"
+   ],
+   "names": [
+    "Ultra Familia"
+   ]
+  },
+  "ultrafiesta.us": {
+   "ids": [
+    "UltraFiesta.us"
+   ],
+   "names": [
+    "Ultra Fiesta"
+   ]
+  },
+  "ultrakidz.us": {
+   "ids": [
+    "UltraKidz.us"
+   ],
+   "names": [
+    "Ultra Kidz"
+   ]
+  },
+  "ultramacho.us": {
+   "ids": [
+    "UltraMacho.us"
+   ],
+   "names": [
+    "Ultra Macho"
+   ]
+  },
+  "ultramex.us": {
+   "ids": [
+    "UltraMex.us"
+   ],
+   "names": [
+    "Ultra Mex"
+   ]
+  },
+  "unimas.us": {
+   "ids": [
+    "UniMas.us"
+   ],
+   "names": [
+    "UniMás"
+   ]
+  },
+  "univision.us": {
+   "ids": [
+    "Univision.us"
+   ],
+   "names": [
+    "Univision"
+   ]
+  },
+  "uptv.us": {
+   "ids": [
+    "UpTV.us"
+   ],
+   "names": [
+    "UP TV"
+   ]
+  },
+  "usanetwork.us": {
+   "ids": [
+    "USANetwork.us"
+   ],
+   "names": [
+    "USA Network"
+   ]
+  },
+  "vh1.us": {
+   "ids": [
+    "VH1.us"
+   ],
+   "names": [
+    "VH1"
+   ]
+  },
+  "vicetv.us": {
+   "ids": [
+    "VICETV.us"
+   ],
+   "names": [
+    "VICE"
+   ]
+  },
+  "viendomovies.us": {
+   "ids": [
+    "ViendoMovies.us"
+   ],
+   "names": [
+    "ViendoMovies"
+   ]
+  },
+  "wetv.us": {
+   "ids": [
+    "WeTV.us"
+   ],
+   "names": [
+    "WE tv"
+   ]
+  },
+  "youtooamerica.us": {
+   "ids": [
+    "YoutooAmerica.us"
+   ],
+   "names": [
+    "YouToo America"
+   ]
+  }
+ }
+}
